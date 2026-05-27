@@ -1,5 +1,4 @@
 # Never commit secrets
-.env
 
 # Local Coder server state (Docker volume bind)
 coder-data/
@@ -15,3 +14,5 @@ docker-compose.override.yml
 
 # Legacy local OAuth file (prefer root .env)
 coder-github.env
+config.bat
+node_modules
